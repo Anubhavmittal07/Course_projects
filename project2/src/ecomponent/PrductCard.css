@@ -1,0 +1,11 @@
+img{
+    height: 200px;
+    width: 200px;
+    border-radius: 5px;
+}
+.box{
+    background-color: rgb(103, 112, 99);
+    border-radius: 5px;
+    padding: 10px;
+    
+}

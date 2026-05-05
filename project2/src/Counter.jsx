@@ -1,4 +1,5 @@
 import {useState} from 'react' //using hooks -> extension of functionality
+import { useEffect } from 'react';
 export default function Counter()
 {
     const [count, setCount] = useState(0); //state -- count is doctor and setcount is its assistant
@@ -17,6 +18,9 @@ export default function Counter()
         setCount(count=>count-1);
         console.log(count)
     }
+    
+    useEffect(()=>{console.log("Count updated")},[count])
+
     return(
         <>
             <h1>Counter App</h1>
